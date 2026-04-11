@@ -18,7 +18,7 @@ public class CheckedException2 {
     }
 
 	private static void ex() throws CustomizeException {
-		throw new CustomizeException();
+		throw new CustomizeException("hiii");
 		  
 	}
     }

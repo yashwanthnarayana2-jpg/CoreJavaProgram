@@ -1,4 +1,4 @@
-package com.alltasks;
+ package com.alltasks;
 
 public class TaskaArrMaxSubarrayelement {
 

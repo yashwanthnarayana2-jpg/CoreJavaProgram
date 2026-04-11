@@ -21,6 +21,7 @@ public class CheckedException1 {
 		  else {
 			  throw new ArithmeticException("with zero not possible");
 		  }
+		   
 	}
 	
 

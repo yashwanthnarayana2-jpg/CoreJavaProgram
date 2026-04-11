@@ -1,5 +1,4 @@
 package com.homepractising;
-
 class Card {
 	String invite;
 	 char guest;

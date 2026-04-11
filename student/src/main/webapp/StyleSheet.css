@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+body {
+	width: 100%;
+	height: 100%;
+	background-size: cover;
+	color: rgb(20, 11, 185);
+	text-align: center;
+	font-weight: bold;
+	padding: 10px;
+}
+
+body form {
+	background-color: white;
+	padding: 20px;
+	border-radius: 10px;
+	display: inline-block;
+	outline: 3px solid rgb(30, 29, 29);;
+}
+body h1{
+	font-size:40px;
+	 text-shadow: 0px 0px 5px rgb(225, 217, 217);
+     border-radius: 5px;
+}
+#submit {
+	color: #060606;
+	border: 2px solid black;
+	background-color: #dbcfcf;
+	font-size: medium;
+	font-weight: bold;
+}
+
+#submit:hover {
+	background-color: #10d524;
+}

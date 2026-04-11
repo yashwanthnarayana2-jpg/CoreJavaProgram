@@ -1,18 +1,21 @@
 package com.homepractising;
 
- class CustomizeException extends Exception{
-	CustomizeException(String s){
+public class CustomizeException extends Exception {
+	public CustomizeException(String s) {
 		super(s);
 	}
-	CustomizeException(){
+	public CustomizeException() {
 		
 	}
+  
 }
- class  CException extends Exception{
-	CException(String s){
-		super(s);
-	}
-	CException(){
+
+class CException extends CustomizeException {
+	public CException(String s) {
+		 super(s);
+	} 
+	public CException() {
 		
-	}
+	} 
+
 }

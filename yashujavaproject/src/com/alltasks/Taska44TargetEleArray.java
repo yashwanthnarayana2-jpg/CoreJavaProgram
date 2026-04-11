@@ -1,5 +1,5 @@
 package com.alltasks;
-
+//burte force technique
 //target value =sum of elements
 import java.util.Scanner;
 

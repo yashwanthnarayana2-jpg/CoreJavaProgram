@@ -12,7 +12,7 @@ public class UncheckedException3 {
 			try {
 				System.out.println("Enter number");
 				int a = sc.nextInt();
-				System.out.println("you got it");
+				System.out.println("you got it"+a);
 				b=false;
 
 			} catch (Exception e) {
@@ -24,5 +24,5 @@ public class UncheckedException3 {
 
 		} while (b);
 
-	}
+	sc.close();}
 }

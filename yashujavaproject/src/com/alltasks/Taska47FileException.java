@@ -5,7 +5,7 @@ import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
 
-public class Taska47CheckedException {
+public class Taska47FileException {
 
 	public static void main(String[] args) throws FileNotFoundException,IOException, InterruptedException     {
      File f = new File("C:\\FileException\\Yashu.txt");
