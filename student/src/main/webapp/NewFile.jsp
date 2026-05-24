@@ -2,6 +2,6 @@
 <html>
 <body>
     <h2>Student Registered Successfully!</h2>
-    <a href="index.html">Add Another</a>
+    <a href="/student">Add Another</a>
 </body>
 </html>

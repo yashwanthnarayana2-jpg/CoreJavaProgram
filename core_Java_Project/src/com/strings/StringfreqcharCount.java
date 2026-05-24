@@ -1,0 +1,24 @@
+package com.strings;
+
+public class StringfreqcharCount {
+
+	public static void main(String[] args) {
+		 String str="aaabbaabcc";
+		 boolean[] b=new boolean[str.length()];
+		 for(int i=0;i<str.length();i++) {
+			 int count=0;
+			 if(b[i]) {
+				continue; 
+			 }
+			for(int j=0;j<str.length();j++) {
+				if(str.charAt(i)==str.charAt(j)) {
+				count++;
+				b[j]=true;
+			} 
+			}
+			
+			System.out.println(str.charAt(i)+":"+count+"times");
+		 }
+	}
+
+}
